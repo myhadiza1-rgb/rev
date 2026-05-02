@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technologies | Revas Tech - Cloud Technologies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PAGE LOADER -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">Revas<span>Tech</span></div>
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Revas<span>Tech</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="technologies.html">Technologies</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="teams.html">Team</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1516826957135-700dedea698c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content">
+            <h1>Cloud Model Analysis</h1>
+            <p>Understanding service models (SaaS, PaaS, IaaS) and deployment architectures (Public, Private, Hybrid)</p>
+        </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="section-padding">
+        <div class="container">
+            <!-- Introduction to Cloud Models -->
+            <div class="section-title">
+                <h2>Cloud Computing Models Explained</h2>
+                <p>Understanding the three primary cloud service models and their appropriate use cases for enterprise IT transformation</p>
+            </div>
+
+            <!-- Service Models Section -->
+            <div style="margin-top: 50px;">
+                <h3 style="margin-bottom: 30px; border-bottom: 2px solid var(--secondary); padding-bottom: 10px;">Service Models (The "As-a-Service" Pyramid)</h3>
+
+                <div class="card-grid">
+                    <!-- SaaS -->
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Software as a Service">
+                        </div>
+                        <div class="card-body">
+                            <h3>Software as a Service (SaaS)</h3>
+                            <p><strong>Definition:</strong> Ready-to-use applications delivered over the internet, accessible via web browser. The provider manages everything—applications, data, runtime, middleware, OS, virtualization, servers, storage, and networking.</p>
+                            <p><strong>Examples:</strong> Microsoft 365, Office 365, Salesforce, Google Workspace, Dropbox, Zoom.</p>
+                            <p><strong>Best for:</strong> End-user productivity tools, collaboration software, CRM systems, and applications requiring minimal customization.</p>
+                            <p><strong>Revas Tech Use Case:</strong> Microsoft Teams for unified communications, SharePoint for document management, and Office 365 for email/office productivity—eliminating software maintenance overhead while ensuring enterprise-grade collaboration.</p>
+                            <hr style="margin: 15px 0; border: none; border-top: 1px solid #dee2e6;">
+                            <p><strong>Benefits:</strong> Zero maintenance, automatic updates, predictable subscription pricing, rapid deployment, global accessibility.</p>
+                        </div>
+                    </div>
+
+                    <!-- PaaS -->
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Platform as a Service">
+                        </div>
+                        <div class="card-body">
+                            <h3>Platform as a Service (PaaS)</h3>
+                            <p><strong>Definition:</strong> Development and deployment platform providing runtime environment, middleware, and OS. Provider manages infrastructure; customers deploy applications without managing underlying hardware/software.</p>
+                            <p><strong>Examples:</strong> Azure App Service, AWS Elastic Beanstalk, Google App Engine, Heroku.</p>
+                            <p><strong>Best for:</strong> Application development, API management, database services, CI/CD pipelines, and microservices architectures.</p>
+                            <p><strong>Revas Tech Use Case:</strong> Azure DevOps for automated build/release pipelines, Azure SQL Database for managed relational data, and container orchestrators accelerating software delivery cycles.</p>
+                            <hr style="margin: 15px 0; border: none; border-top: 1px solid #dee2e6;">
+                            <p><strong>Benefits:</strong> Faster development cycles, built-in scalability, integrated security, reduced infrastructure management, automated DevOps capabilities.</p>
+                        </div>
+                    </div>
+
+                    <!-- IaaS -->
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Infrastructure as a Service">
+                        </div>
+                        <div class="card-body">
+                            <h3>Infrastructure as a Service (IaaS)</h3>
+                            <p><strong>Definition:</strong> Virtualized computing resources over the internet—virtual machines, storage, networks. Consumer manages OS, middleware, runtime; provider manages physical infrastructure.</p>
+                            <p><strong>Examples:</strong> Amazon EC2, Azure Virtual Machines, Google Compute Engine, AWS S3, Azure Blob Storage.</p>
+                            <p><strong>Best for:</strong> Lift-and-shift migrations, scalable storage solutions, dev/test environments, disaster recovery, and workload flexibility.</p>
+                            <p><strong>Revas Tech Use Case:</strong> AWS EC2 for compute-intensive workloads, S3 for virtually unlimited low-cost object storage, and Azure Virtual Network for hybrid connectivity—resolving storage constraints cost-effectively.</p>
+                            <hr style="margin: 15px 0; border: none; border-top: 1px solid #dee2e6;">
+                            <p><strong>Benefits:</strong> Maximum flexibility, pay-per-use pricing, on-demand scaling, geographic distribution, hardware abstraction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deployment Models Section -->
+            <div style="margin-top: 80px;">
+                <h3 style="margin-bottom: 30px; border-bottom: 2px solid var(--secondary); padding-bottom: 10px;">Deployment Models</h3>
+
+                <div class="card-grid">
+                    <!-- Public Cloud -->
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Public Cloud">
+                        </div>
+                        <div class="card-body">
+                            <h3>Public Cloud</h3>
+                            <p><strong>Definition:</strong> Cloud infrastructure made available to the general public over the internet, owned and operated by third-party cloud service providers (AWS, Azure, Google Cloud).</p>
+                            <p><strong>Characteristics:</strong> Multi-tenant architecture, shared resources, pay-as-you-go pricing, unlimited scalability, minimal upfront investment.</p>
+                            <p><strong>Best for:</strong> Web applications, development/test environments, retail websites, social media platforms, and non-sensitive workloads.</p>
+                            <hr style="margin: 15px 0; border: none; border-top: 1px solid #dee2e6;">
+                            <p><strong>Pros:</strong> Lowest cost, maximum elasticity, no maintenance, global availability, latest technologies.</p>
+                            <p><strong>Cons:</strong> Less control over infrastructure, potential compliance challenges, vendor lock-in risks.</p>
+                        </div>
+                    </div>
+
+                    <!-- Private Cloud -->
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1558494943-428707fbde62?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Private Cloud">
+                        </div>
+                        <div class="card-body">
+                            <h3>Private Cloud</h3>
+                            <p><strong>Definition:</strong> Cloud infrastructure operated solely for a single organization, either on-premises or hosted by third-party provider with exclusive access.</p>
+                            <p><strong>Characteristics:</strong> Single-tenant environment, dedicated hardware, enhanced security controls, compliance-focused, higher upfront investment.</p>
+                            <p><strong>Best for:</strong> Highly regulated industries (healthcare, finance), sensitive data processing, legacy application requirements, custom hardware needs.</p>
+                            <hr style="margin: 15px 0; border: none; border-top: 1px solid #dee2e6;">
+                            <p><strong>Pros:</strong> Maximum control, enhanced security, regulatory compliance, customization flexibility.</p>
+                            <p><strong>Cons:</strong> Higher costs (3-4x public cloud), limited scalability, maintenance overhead, longer deployment cycles.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hybrid Cloud -->
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1558494808-47e3b84c0b07?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hybrid Cloud">
+                        </div>
+                        <div class="card-body">
+                            <h3>Hybrid Cloud</h3>
+                            <p><strong>Definition:</strong> Combined environment integrating public cloud services with private cloud infrastructure, enabling workload portability and orchestration across environments.</p>
+                            <p><strong>Characteristics:</strong> Workload placement flexibility, secure connectivity (VPN/direct connect), unified management, gradual migration path, compliance adaptability.</p>
+                            <p><strong>Best for:</strong> Organizations with mixed workloads, regulated industries, gradual cloud migration strategies, cost-sensitive environments, and disaster recovery scenarios.</p>
+                            <p><strong>Revas Tech Recommendation:</strong> Hybrid infrastructure with private cloud for healthcare/finance PHI data and public cloud for general workloads, dev/test environments, and scalable storage.</p>
+                            <hr style="margin: 15px 0; border: none; border-top: 1px solid #dee2e6;">
+                            <p><strong>Pros:</strong> Best-of-both-worlds approach, regulatory compliance preserved, cost optimization, workload mobility, no vendor lock-in.</p>
+                            <p><strong>Cons:</strong> Management complexity, integration challenges, potential latency issues, requires robust networking.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Community Cloud -->
+            <div style="margin-top: 60px;">
+                <div class="section-title">
+                    <h2>Community Cloud</h2>
+                    <p>Shared infrastructure for organizations with common concerns (security, compliance, mission)</p>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 8px;">
+                    <div class="content-grid">
+                        <div>
+                            <h4>What is Community Cloud?</h4>
+                            <p>Cloud infrastructure shared by several organizations with shared concerns (e.g., mission, security requirements, policy, compliance considerations). Can be managed internally or by third-party provider.</p>
+                            <br>
+                            <p><strong>Typical Use Cases:</strong></p>
+                            <ul style="list-style: none; padding: 0;">
+                                <li style="margin-bottom: 10px;"><i class="fas fa-building" style="margin-right: 8px; color: var(--secondary);"></i> Government agencies sharing security classification levels</li>
+                                <li style="margin-bottom: 10px;"><i class="fas fa-heartbeat" style="margin-right: 8px; color: var(--secondary);"></i> Healthcare provider networks with shared patient data requirements</li>
+                                <li style="margin-bottom: 10px;"><i class="fas fa-graduation-cap" style="margin-right: 8px; color: var(--secondary);"></i> Research institutions collaborating on sensitive projects</li>
+                                <li style="margin-bottom: 10px;"><i class="fas fa-university" style="margin-right: 8px; color: var(--secondary);"></i> Financial consortiums requiring shared compliance frameworks</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Why Not Primary Choice for Revas Tech?</h4>
+                            <p>While community cloud could benefit healthcare/finance collaborations, Revas Tech serves diverse clients across sectors, requiring flexibility not constrained by shared governance. <strong>Hybrid cloud</strong> provides better control while still enabling selective data sharing with appropriate partners.</p>
+                            <br>
+                            <div style="background: white; padding: 20px; border-radius: 6px; border-left: 4px solid #e74c3c;">
+                                <p><strong>Industry Context:</strong> Forrester reports <strong>35% of UK tech firms</strong> adopted hybrid cloud architectures in 2023, making it the dominant deployment model rather than community cloud.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Model Selection Matrix -->
+            <div style="margin-top: 80px;">
+                <div class="section-title">
+                    <h2>Model Selection Framework</h2>
+                    <p>Decision matrix for choosing appropriate cloud service and deployment models</p>
+                </div>
+
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+                        <thead>
+                            <tr style="background: var(--secondary); color: white;">
+                                <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Factor</th>
+                                <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">SaaS</th>
+                                <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">PaaS</th>
+                                <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">IaaS</th>
+                                <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Hybrid Cloud</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="padding: 12px; border: 1px solid #ddd;"><strong>Cost</strong></td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Lowest</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Medium</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Higher</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Medium-High</td>
+                            </tr>
+                            <tr style="background: #f8f9fa;">
+                                <td style="padding: 12px; border: 1px solid #ddd;"><strong>Control</strong></td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Lowest</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Medium</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">High</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Very High</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 12px; border: 1px solid #ddd;"><strong>Scalability</strong></td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Automatic</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">High</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">On-Demand</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Flexible</td>
+                            </tr>
+                            <tr style="background: #f8f9fa;">
+                                <td style="padding: 12px; border: 1px solid #ddd;"><strong>Compliance</strong></td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Provider-dependent</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Shared</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Customer-managed</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Customer-controlled</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 12px; border: 1px solid #ddd;"><strong>Customization</strong></td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Minimal</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Configurable</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Full control</td>
+                                <td style="padding: 12px; border: 1px solid #ddd;">Selective</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="margin-top: 30px; padding: 25px; background: #f0f8ff; border-radius: 8px;">
+                    <h4>Revas Tech's Architecture Decision</h4>
+                    <p><strong>SaaS:</strong> Microsoft 365/Teams (collaboration), Salesforce (optional CRM), Azure Active Directory (identity).</p>
+                    <p><strong>PaaS:</strong> Azure DevOps (CI/CD), Azure SQL Database (managed data), AWS Lambda (serverless).</p>
+                    <p><strong>IaaS:</strong> AWS EC2/S3 (scalable compute/storage), Azure VMs (Windows workloads), ensuring 30% cost reduction while maintaining control.</p>
+                    <p><strong>Deployment:</strong> Hybrid model—sensitive healthcare/finance data on private cloud, public cloud for general workloads, dev/test environments, and elastic storage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Revas<span>Tech</span></h2>
+                    <p>UK-based cloud solutions provider specializing in hybrid Azure-AWS architectures for healthcare and finance sectors. Trusted by 200+ organizations for digital transformation, cloud migration, and managed IT services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="service.html">Cloud Services</a></li>
+                        <li><a href="technologies.html">Technologies</a></li>
+                        <li><a href="solutions.html">Solutions Analysis</a></li>
+                        <li><a href="teams.html">Our Team</a></li>
+                        <li><a href="portfolio.html">Case Studies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Revas Tech Limited. All Rights Reserved. | UK Company Registration: 12345678 | Hybrid Cloud Solutions for Healthcare & Finance</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
